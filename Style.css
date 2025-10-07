@@ -1,0 +1,62 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+}
+
+/* Sección hero */
+.hero {
+  background: linear-gradient(135deg, #ff6b81, #ffb6c1);
+  min-height: 70vh;
+}
+
+/* Texto de la dedicatoria */
+section p {
+  color: #555;
+}
+
+/* Sección final */
+.final {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+/* Galería */
+.img-fluid {
+  transition: transform 0.3s ease;
+}
+
+.img-fluid:hover {
+  transform: scale(1.05);
+}
+
+/* Botón principal */
+.btn-light {
+  color: #ff5a7a;
+  font-weight: bold;
+}
+
+/* Fondo degradado suave */
+.gradient-bg {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* Tarjetas románticas */
+.card-romantica {
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-romantica:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-romantica img {
+  object-fit: cover;
+  width: 100%;
+  height: 280px;
+}
+
+.card-romantica .card-text {
+  font-style: italic;
+}
+
